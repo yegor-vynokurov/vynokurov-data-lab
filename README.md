@@ -27,13 +27,13 @@ docker compose down -v # del volume with data. must be careful
 
 
 
-Раз в несколько недель или после активных экспериментов можешь запускать:
+after active experiments:
 docker system df
 
 
-Чтобы удалить ненужный кэш сборки:
+del unnecessary cash:
 docker builder prune
 
 
-А для более широкой очистки:
+wide cleaning:
 docker system prune
